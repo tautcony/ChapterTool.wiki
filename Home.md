@@ -1,0 +1,1 @@
+本wiki将简述ChapterTool的各项功能，运行所需的环境等详见README。
