@@ -1,8 +1,8 @@
 # ChapterTool Wiki
 
-ChapterTool 是一款基于 Avalonia 的跨平台章节编辑器，可从文本、光盘播放列表和媒体容器导入章节，完成编辑、校时、合并与格式转换后再导出。当前维护版本基于 .NET 10。
+ChapterTool 是一款跨平台章节编辑器，支持从文本、光盘播放列表、媒体容器与多种章节格式导入内容，完成编辑、时间变换、合并与格式转换后再导出。
 
-本文档说明 ChapterTool 的功能、操作流程与运行要求。
+本文档介绍桌面应用、命令行工具、浏览器版和 Node.js 包的使用方式。
 
 ## 从这里开始
 
@@ -15,14 +15,22 @@ ChapterTool 是一款基于 Avalonia 的跨平台章节编辑器，可从文本�
 - [帧率切换与帧数的计算](帧率切换与帧数的计算)：自动检测、显示与实际帧率转换
 - [章节片段的切换与合并](章节片段的切换与合并)：多 Edition、MPLS/IFO 片段和追加合并
 - [设置](设置)：语言、外部工具、输出编码、主题与字体
-- [命令行](命令行)：`formats`、`inspect`、`convert` 和 GUI 启动
+- [命令行](命令行)：`formats`、`inspect`、`convert`、Lua 表达式与帧率覆盖
+- [浏览器与 Node.js](浏览器与Node.js)：WASM 在线体验与 Node.js 包使用
 - [常见问题](常见问题)：外部工具、保存目录、帧率和日志排查
+
+## 使用方式
+
+- **桌面应用**：适合交互式编辑、预览和保存章节。
+- **命令行工具**：适合检查来源、批量转换和脚本处理，详见[命令行](命令行)。
+- **浏览器版**：无需安装桌面应用即可在浏览器中导入、编辑和导出章节，详见[浏览器与 Node.js](浏览器与Node.js)。
+- **Node.js 包**：适合在 JavaScript 或 TypeScript 程序中调用章节处理功能，详见[浏览器与 Node.js](浏览器与Node.js)。
 
 ## 下载与源码
 
 - [GitHub Releases](https://github.com/tautcony/ChapterTool/releases)
 - [项目源码与 README](https://github.com/tautcony/ChapterTool)
-- [浏览器 WASM 演示](https://tautcony.github.io/ChapterTool/)（Core 子集，便于快速体验导入/编辑/导出）
+- [浏览器 WASM 演示](https://tautcony.github.io/ChapterTool/)
 - 许可证：[GPLv3+](https://github.com/tautcony/ChapterTool#license)
 
 框架依赖版需要 .NET 10 Runtime；从源码构建需要 .NET 10 SDK。`ffprobe`、`mkvextract` 和 `eac3to` 只在载入相应来源时需要，详见[支持的导入与导出格式](支持的导入与导出格式)。
