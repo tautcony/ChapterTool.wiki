@@ -1,0 +1,51 @@
+章节载入与保存.md
+  s_2b5c97141c5823::t_45bb9326d61b1c 34-35,39
+命令行.md
+  s_2b5c97141c5823::t_feddcfa4dedc0b 5
+  s_2b5c97141c5823::t_49442eef9be8b7 71-73,82-83,85
+常见问题.md
+  s_2b5c97141c5823::t_49442eef9be8b7 9,36
+  s_2b5c97141c5823::t_50bdecbcb9be40 43-44
+  s_2b5c97141c5823::t_57a61de052ff8b 32
+  s_2b5c97141c5823::t_45bb9326d61b1c 18
+设置.md
+  s_2b5c97141c5823::t_337c610d6752e8 10
+  s_2b5c97141c5823::t_971cf8a0fa48f6 32
+  s_2b5c97141c5823::t_50bdecbcb9be40 67-68
+  s_2b5c97141c5823::t_49442eef9be8b7 15,17,24,27-30
+  s_2b5c97141c5823::t_9a76223da8c5cc 31
+编辑章节条目.md
+  s_2b5c97141c5823::t_49442eef9be8b7 13,17
+浏览器与Node.js.md
+  s_2b5c97141c5823::t_57a61de052ff8b 62
+  s_2b5c97141c5823::t_49442eef9be8b7 23
+章节保存格式选择.md
+  s_2b5c97141c5823::t_feddcfa4dedc0b 19
+快速开始.md
+  s_2b5c97141c5823::t_45bb9326d61b1c 32
+  s_2b5c97141c5823::t_feddcfa4dedc0b 13
+帧率切换与帧数的计算.md
+  s_2b5c97141c5823::t_57a61de052ff8b 24-26
+home.md
+  s_2b5c97141c5823::t_50bdecbcb9be40 38
+  s_2b5c97141c5823::t_971cf8a0fa48f6 36
+支持的导入与导出格式.md
+  s_2b5c97141c5823::t_49442eef9be8b7 16,20,24,44
+  s_2b5c97141c5823::t_971cf8a0fa48f6 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "72944ed1e4c3a9df0b1cb621669d89609ac25424",
+  "prompts": {},
+  "sessions": {
+    "s_2b5c97141c5823": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0239c-dee5-7c53-a197-5cc806a7dfbb",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "TautCony <i@tautcony.xyz>"
+    }
+  }
+}
