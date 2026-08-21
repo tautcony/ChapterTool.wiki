@@ -33,6 +33,6 @@ ChapterTool 是一款跨平台章节编辑器，支持从文本、光盘播放�
 - [浏览器 WASM 演示](https://tautcony.github.io/ChapterTool/)
 - 许可证：[GPLv3+](https://github.com/tautcony/ChapterTool#license)
 
-框架依赖版需要 .NET 10 Runtime；从源码构建需要 .NET 10 SDK。`ffprobe`、`mkvextract` 和 `eac3to` 只在载入相应来源时需要，详见[支持的导入与导出格式](支持的导入与导出格式)。
+框架依赖版需要 .NET 10 Runtime；从源码构建需要 .NET 10 SDK。`ffprobe` 和 `mkvextract` 只在载入相应媒体来源时需要，BDMV 目录使用内置托管解析器，详见[支持的导入与导出格式](支持的导入与导出格式)。
 
-设置文件默认位于用户本地配置目录下的 `ChapterTool/settings.json`（Windows 为 `%LOCALAPPDATA%`，macOS/Linux 为 `~/.local/share`），详见[设置](设置)。
+设置文件默认位于用户本地配置目录下的 `ChapterTool/settings.json`（Windows 使用 `%LOCALAPPDATA%`，macOS 使用 `~/Library/Application Support`，Linux 使用 `~/.local/share`），详见[设置](设置)。

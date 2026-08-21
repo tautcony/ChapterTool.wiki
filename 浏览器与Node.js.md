@@ -20,7 +20,7 @@ dotnet run --project src/ChapterTool.Wasm/ChapterTool.Wasm.csproj --launch-profi
 
 - 可以从字节内容导入文本、XML、WebVTT、CUE、MPLS、IFO、XPL，以及 FLAC/TAK 中的内嵌 CUE。
 - 支持章节编辑、片段选择与合并、表达式、预览、导出、拖放和浏览器下载。
-- 不调用 `ffprobe`、`mkvextract` 或 `eac3to`，也不能直接打开桌面应用使用的本地路径。
+- 不调用 `ffprobe`、`mkvextract` 或 `eac3to`，也不能直接打开桌面应用使用的本地路径；BDMV 目录和媒体容器等依赖桌面路径或外部工具的来源不在浏览器支持范围内。
 - 保存结果通过浏览器下载；不能选择桌面应用中的默认保存目录。
 
 ## Node.js 包
@@ -59,6 +59,6 @@ console.log(exported.content);
 - 使用者只需要安装 Node.js，不需要 .NET SDK。
 - 运行时要求 Node.js 20、22、24 或更高版本。
 - 支持 UTF-8 字符串、Buffer 和 Uint8Array 输入。
-- 只能处理可移植的字节输入格式，不调用 `ffprobe`、`mkvextract` 或 `eac3to`。
+- 只能处理可移植的字节输入格式，不调用 `ffprobe`、`mkvextract` 或其他桌面外部工具。
 - 单次导入最多 64 MiB；超过限制会抛出 `RangeError`，错误代码为 `INPUT_TOO_LARGE`。
 - 不包含桌面工作区、浏览器下载、设置、日志和文件选择器。
