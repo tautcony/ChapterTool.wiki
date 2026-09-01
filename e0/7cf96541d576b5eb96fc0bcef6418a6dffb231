@@ -1,0 +1,66 @@
+Command-Line.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-56
+Settings.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-37
+编辑时间戳.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 17,61
+FAQ.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-33
+Editing-Timestamps.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-28
+Browser-and-Node.js.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-40
+Quick-Start.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-44
+Editing-Chapter-Names.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-22
+Supported-Import-and-Export-Formats.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-38
+命令行.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 85
+编辑章节条目.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 29
+章节片段的切换与合并.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 23
+Loading-and-Saving-Chapters.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-23
+Frame-Rates-and-Frame-Counts.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-19
+home.md
+  s_8525b054757b18::t_aeced49bb39b95 3-4,9,41-48,50
+  s_8525b054757b18::t_60ecbd272b8778 11-22,27-29,38-40
+  s_8525b054757b18::t_4f4904801a35d7 10
+章节载入与保存.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 11,18,41
+Editing-Chapter-Entries.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-23
+Choosing-an-Output-Format.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-19
+_Sidebar.md
+  s_8525b054757b18::t_60ecbd272b8778 4-5,9-16,20-22
+  s_8525b054757b18::t_aeced49bb39b95 3,23-39
+快速开始.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 36,45,63
+Switching-and-Merging-Segments.en-US.md
+  s_8525b054757b18::t_d564e0359a82be 1-19
+章节保存格式选择.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 25
+支持的导入与导出格式.zh-CN.md
+  s_8525b054757b18::t_60ecbd272b8778 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "e07cf96541d576b5eb96fc0bcef6418a6dffb231",
+  "prompts": {},
+  "sessions": {
+    "s_8525b054757b18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a05b78-31fe-7841-aad3-27625618467e",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "TautCony <i@tautcony.xyz>"
+    }
+  }
+}
